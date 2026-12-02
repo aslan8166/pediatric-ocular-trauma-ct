@@ -1,0 +1,60 @@
+variable,bulgu,metric,paired_eyes,excluded_eyes,estimate
+ct_shallow_ac,Sığ veya düz ön kamara,agreement,58,1,0.931034482758621
+ct_shallow_ac,Sığ veya düz ön kamara,kappa,58,1,0.842284160435078
+ct_shallow_ac,Sığ veya düz ön kamara,ac1,58,1,0.911812220849568
+ct_gas,Göz içi gaz,agreement,58,1,1
+ct_gas,Göz içi gaz,kappa,58,1,1
+ct_gas,Göz içi gaz,ac1,58,1,1
+ct_lens_subluxation,Lens subluksasyonu,agreement,58,1,0.913793103448276
+ct_lens_subluxation,Lens subluksasyonu,kappa,58,1,0.349775784753364
+ct_lens_subluxation,Lens subluksasyonu,ac1,58,1,0.907826777910211
+ct_lens_dislocation,Lens dislokasyonu,agreement,58,1,0.948275862068966
+ct_lens_dislocation,Lens dislokasyonu,kappa,58,1,0.382978723404255
+ct_lens_dislocation,Lens dislokasyonu,ac1,58,1,0.946050693744671
+ct_aphakia,Travmatik afaki,agreement,58,1,0.982758620689655
+ct_aphakia,Travmatik afaki,kappa,58,1,0.850515463917525
+ct_aphakia,Travmatik afaki,ac1,58,1,0.981704912861762
+ct_iofb,Göz içi yabancı cisim,agreement,58,1,0.982758620689655
+ct_iofb,Göz içi yabancı cisim,kappa,58,1,0.660818713450291
+ct_iofb,Göz içi yabancı cisim,ac1,58,1,0.982310331681281
+ct_vh,Vitreus içi hemoraji varlığı,agreement,58,1,0.913793103448276
+ct_vh,Vitreus içi hemoraji varlığı,kappa,58,1,0.714285714285714
+ct_vh,Vitreus içi hemoraji varlığı,ac1,58,1,0.898645696810835
+ct_subretinal_suprachoroidal_hemorrhage,Subretinal veya suprakoroidal hemoraji,agreement,58,1,0.913793103448276
+ct_subretinal_suprachoroidal_hemorrhage,Subretinal veya suprakoroidal hemoraji,kappa,58,1,0.62962962962963
+ct_subretinal_suprachoroidal_hemorrhage,Subretinal veya suprakoroidal hemoraji,ac1,58,1,0.902496427670841
+ct_choroidal_detachment,Koroid dekolmanı,agreement,58,1,0.982758620689655
+ct_choroidal_detachment,Koroid dekolmanı,kappa,58,1,0.79136690647482
+ct_choroidal_detachment,Koroid dekolmanı,ac1,58,1,0.98201689791489
+ct_retinal_detachment,Retina dekolmanı,agreement,59,0,0.966101694915254
+ct_retinal_detachment,Retina dekolmanı,kappa,59,0,0.652941176470588
+ct_retinal_detachment,Retina dekolmanı,ac1,59,0,0.964369291160263
+ct_contour_loss,Glob kontur kaybı,agreement,58,1,1
+ct_contour_loss,Glob kontur kaybı,kappa,58,1,1
+ct_contour_loss,Glob kontur kaybı,ac1,58,1,1
+ct_scleral_discontinuity,Skleral süreksizlik,agreement,58,1,0.931034482758621
+ct_scleral_discontinuity,Skleral süreksizlik,kappa,58,1,0.573529411764706
+ct_scleral_discontinuity,Skleral süreksizlik,ac1,58,1,0.925010101010101
+ct_retrobulbar_hemorrhage,Retrobulber hemoraji veya kitle etkisi,agreement,58,1,0.948275862068966
+ct_retrobulbar_hemorrhage,Retrobulber hemoraji veya kitle etkisi,kappa,58,1,0.809210526315789
+ct_retrobulbar_hemorrhage,Retrobulber hemoraji veya kitle etkisi,ac1,58,1,0.940185630800963
+ct_tenting,Glob tentingi (<130°),agreement,56,3,1
+ct_tenting,Glob tentingi (<130°),kappa,56,3,1
+ct_tenting,Glob tentingi (<130°),ac1,56,3,1
+ct_optic_nerve_abnormality,Optik sinir anormalliği,agreement,58,1,0.982758620689655
+ct_optic_nerve_abnormality,Optik sinir anormalliği,kappa,58,1,0.658823529411764
+ct_optic_nerve_abnormality,Optik sinir anormalliği,ac1,58,1,0.982313028893802
+ct_optic_canal,Optik kanal tutulumu,agreement,58,1,1
+ct_optic_canal,Optik kanal tutulumu,kappa,58,1,
+ct_optic_canal,Optik kanal tutulumu,ac1,58,1,1
+ct_orbital_fracture,Orbita kırığı,agreement,58,1,0.96551724137931
+ct_orbital_fracture,Orbita kırığı,kappa,58,1,0.913818722139673
+ct_orbital_fracture,Orbita kırığı,ac1,58,1,0.956909361069836
+ct_eom_entrapment,Ekstraoküler kas sıkışması,agreement,58,1,0.913793103448276
+ct_eom_entrapment,Ekstraoküler kas sıkışması,kappa,58,1,0.585714285714286
+ct_eom_entrapment,Ekstraoküler kas sıkışması,ac1,58,1,0.903949656371616
+ct_orbital_emphysema,Orbital amfizem,agreement,58,1,0.96551724137931
+ct_orbital_emphysema,Orbital amfizem,kappa,58,1,0.905996758508914
+ct_orbital_emphysema,Orbital amfizem,ac1,58,1,0.957787481804949
+ct_vh_grade,Vitreus içi hemoraji derecesi,agreement,52,7,1
+ct_vh_grade,Vitreus içi hemoraji derecesi,weighted_kappa,52,7,1

@@ -1,0 +1,282 @@
+variable,label,type,coding,unit,source
+age,age,numeric,,,Clinical workbook or documented investigator confirmation
+annual_followup_ge10,annual followup ge10,numeric,,,Clinical workbook or documented investigator confirmation
+annual_retained_eye_eligible,annual retained eye eligible,numeric,,,Clinical workbook or documented investigator confirmation
+aphakia_pseudophakia_raw,aphakia pseudophakia raw,character,,,Clinical workbook or documented investigator confirmation
+aphakia_pseudophakia_recorded,aphakia pseudophakia recorded,numeric,,,Clinical workbook or documented investigator confirmation
+aphakia_pseudophakia_status,aphakia pseudophakia status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+aphakia_pseudophakia_year1_eligible_status,aphakia pseudophakia year1 eligible status,numeric,Recorded status restricted to retained eyes with >=10mo follow-up; designated visit timing investigator-verified where applicable,,Clinical workbook or documented investigator confirmation
+baseline_rd,baseline rd,numeric,,,Clinical workbook or documented investigator confirmation
+baseline_rd_raw,baseline rd raw,character,,,Clinical workbook or documented investigator confirmation
+baseline_rd_status,baseline rd status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+clinical_vh,clinical vh,numeric,,,Clinical workbook or documented investigator confirmation
+clinical_vh_raw,clinical vh raw,character,,,Clinical workbook or documented investigator confirmation
+clinical_vh_status,clinical vh status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+commotio,commotio,numeric,,,Clinical workbook or documented investigator confirmation
+commotio_raw,commotio raw,character,,,Clinical workbook or documented investigator confirmation
+commotio_status,commotio status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+corneal_scar_raw,corneal scar raw,character,,,Clinical workbook or documented investigator confirmation
+corneal_scar_recorded,corneal scar recorded,numeric,,,Clinical workbook or documented investigator confirmation
+corneal_scar_status,corneal scar status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+corneal_scar_year1_eligible_status,corneal scar year1 eligible status,numeric,Recorded status restricted to retained eyes with >=10mo follow-up; designated visit timing investigator-verified where applicable,,Clinical workbook or documented investigator confirmation
+ct6,Exact CT6 burden,integer,0–6; only when every required domain is resolved,,Recomputed domains
+ct6_lower,CT6 lowest logically possible burden,integer,Unresolved domains assigned 0 for bounds only,,Recomputed domains
+ct6_unresolved_domains,Unresolved domain count for CT6,integer,,,Recomputed domains
+ct6_upper,CT6 highest logically possible burden,integer,Unresolved domains assigned 1 for bounds only,,Recomputed domains
+ct8,Exact CT8 burden,integer,0–8; only when every required domain is resolved,,Recomputed domains
+ct8_lower,CT8 lowest logically possible burden,integer,Unresolved domains assigned 0 for bounds only,,Recomputed domains
+ct8_unresolved_domains,Unresolved domain count for CT8,integer,,,Recomputed domains
+ct8_upper,CT8 highest logically possible burden,integer,Unresolved domains assigned 1 for bounds only,,Recomputed domains
+ct_ac_difference_mm,ac difference mm,numeric,Computed from paired measurements; injured minus fellow or injured/fellow,,CT raw quantitative measurements
+ct_ac_difference_mm_status,Inter-eye quantitative eligibility and availability,factor,"measured = applicable and observed; bilateral_injury, aphakia, lens_dislocation, lens_deformity = not applicable; unavailable_components, missing, uncertain, unassessable, unknown = unavailable when applicable",,Protocol and source fields
+ct_ac_fellow_mm,ac fellow mm,numeric,Text uncertainty converted to missing; reason retained,mm,CT column AD
+ct_ac_fellow_mm_status,Quantitative measurement status,factor,measured/missing/uncertain/unassessable/unknown,,CT column AD
+ct_ac_injured_mm,ac injured mm,numeric,Text uncertainty converted to missing; reason retained,mm,CT column AC
+ct_ac_injured_mm_status,Quantitative measurement status,factor,measured/missing/uncertain/unassessable/unknown,,CT column AC
+ct_aphakia,aphakia,integer,0 absent; 1 present; blank unresolved,,CT column J
+ct_aphakia_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_aphakia_status
+ct_aphakia_raw,Original categorical CT label,character,Preserved source label,,CT column J
+ct_aphakia_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column J
+ct_axial_fellow_mm,axial fellow mm,numeric,Text uncertainty converted to missing; reason retained,mm,CT column AA
+ct_axial_fellow_mm_status,Quantitative measurement status,factor,measured/missing/uncertain/unassessable/unknown,,CT column AA
+ct_axial_injured_mm,axial injured mm,numeric,Text uncertainty converted to missing; reason retained,mm,CT column Z
+ct_axial_injured_mm_status,Quantitative measurement status,factor,measured/missing/uncertain/unassessable/unknown,,CT column Z
+ct_axial_ratio,axial ratio,numeric,Computed from paired measurements; injured minus fellow or injured/fellow,,CT raw quantitative measurements
+ct_axial_ratio_status,Inter-eye quantitative eligibility and availability,factor,"measured = applicable and observed; bilateral_injury, aphakia, lens_dislocation, lens_deformity = not applicable; unavailable_components, missing, uncertain, unassessable, unknown = unavailable when applicable",,Protocol and source fields
+ct_choroidal_detachment,choroidal detachment,integer,0 absent; 1 present; blank unresolved,,CT column O
+ct_choroidal_detachment_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_choroidal_detachment_status
+ct_choroidal_detachment_raw,Original categorical CT label,character,Preserved source label,,CT column O
+ct_choroidal_detachment_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column O
+ct_contour_loss,contour loss,integer,0 absent; 1 present; blank unresolved,,CT column Q
+ct_contour_loss_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_contour_loss_status
+ct_contour_loss_raw,Original categorical CT label,character,Preserved source label,,CT column Q
+ct_contour_loss_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column Q
+ct_eom_entrapment,eom entrapment,integer,0 absent; 1 present; blank unresolved,,CT column X
+ct_eom_entrapment_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_eom_entrapment_status
+ct_eom_entrapment_raw,Original categorical CT label,character,Preserved source label,,CT column X
+ct_eom_entrapment_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column X
+ct_fracture_defect_mm,fracture defect mm,numeric,Text uncertainty converted to missing; reason retained,mm,CT column AJ
+ct_fracture_defect_mm_status,Quantitative measurement status,factor,measured/missing/uncertain/unassessable/unknown,,CT column AJ
+ct_gas,gas,integer,0 absent; 1 present; blank unresolved,,CT column G
+ct_gas_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_gas_status
+ct_gas_raw,Original categorical CT label,character,Preserved source label,,CT column G
+ct_gas_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column G
+ct_globe_position_difference_mm,Signed globe position difference,numeric,Injured minus fellow; positive denotes proptosis; zero is valid,mm,Radiologist-confirmed CT column AI
+ct_globe_position_difference_mm_status,Inter-eye quantitative eligibility and availability,factor,"measured = applicable and observed; bilateral_injury, aphakia, lens_dislocation, lens_deformity = not applicable; unavailable_components, missing, uncertain, unassessable, unknown = unavailable when applicable",,Protocol and source fields
+ct_iofb,iofb,integer,0 absent; 1 present; blank unresolved,,CT column K
+ct_iofb_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_iofb_status
+ct_iofb_material_raw,Conditional foreign body material,character,Not a separate binary finding,,CT column L
+ct_iofb_raw,Original categorical CT label,character,Preserved source label,,CT column K
+ct_iofb_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column K
+ct_lens_dislocation,lens dislocation,integer,0 absent; 1 present; blank unresolved,,CT column I
+ct_lens_dislocation_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_lens_dislocation_status
+ct_lens_dislocation_raw,Original categorical CT label,character,Preserved source label,,CT column I
+ct_lens_dislocation_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column I
+ct_lens_subluxation,lens subluxation,integer,0 absent; 1 present; blank unresolved,,CT column H
+ct_lens_subluxation_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_lens_subluxation_status
+ct_lens_subluxation_raw,Original categorical CT label,character,Preserved source label,,CT column H
+ct_lens_subluxation_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column H
+ct_optic_canal,optic canal,integer,0 absent; 1 present; blank unresolved,,CT column V
+ct_optic_canal_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_optic_canal_status
+ct_optic_canal_raw,Original categorical CT label,character,Preserved source label,,CT column V
+ct_optic_canal_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column V
+ct_optic_nerve_abnormality,optic nerve abnormality,integer,0 absent; 1 present; blank unresolved,,CT column U
+ct_optic_nerve_abnormality_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_optic_nerve_abnormality_status
+ct_optic_nerve_abnormality_raw,Original categorical CT label,character,Preserved source label,,CT column U
+ct_optic_nerve_abnormality_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column U
+ct_orbital_emphysema,orbital emphysema,integer,0 absent; 1 present; blank unresolved,,CT column Y
+ct_orbital_emphysema_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_orbital_emphysema_status
+ct_orbital_emphysema_raw,Original categorical CT label,character,Preserved source label,,CT column Y
+ct_orbital_emphysema_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column Y
+ct_orbital_fracture,orbital fracture,integer,0 absent; 1 present; blank unresolved,,CT column W
+ct_orbital_fracture_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_orbital_fracture_status
+ct_orbital_fracture_raw,Original categorical CT label,character,Preserved source label,,CT column W
+ct_orbital_fracture_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column W
+ct_proptosis_mm,proptosis mm,numeric,Text uncertainty converted to missing; reason retained,mm,CT column AI
+ct_proptosis_mm_status,Quantitative measurement status,factor,measured/missing/uncertain/unassessable/unknown,,CT column AI
+ct_retinal_detachment,retinal detachment,integer,0 absent; 1 present; blank unresolved,,CT column P
+ct_retinal_detachment_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_retinal_detachment_status
+ct_retinal_detachment_raw,Original categorical CT label,character,Preserved source label,,CT column P
+ct_retinal_detachment_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column P
+ct_retrobulbar_hemorrhage,retrobulbar hemorrhage,integer,0 absent; 1 present; blank unresolved,,CT column S
+ct_retrobulbar_hemorrhage_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_retrobulbar_hemorrhage_status
+ct_retrobulbar_hemorrhage_raw,Original categorical CT label,character,Preserved source label,,CT column S
+ct_retrobulbar_hemorrhage_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column S
+ct_scleral_discontinuity,scleral discontinuity,integer,0 absent; 1 present; blank unresolved,,CT column R
+ct_scleral_discontinuity_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_scleral_discontinuity_status
+ct_scleral_discontinuity_raw,Original categorical CT label,character,Preserved source label,,CT column R
+ct_scleral_discontinuity_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column R
+ct_shallow_ac,shallow ac,integer,0 absent; 1 present; blank unresolved,,CT column F
+ct_shallow_ac_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_shallow_ac_status
+ct_shallow_ac_raw,Original categorical CT label,character,Preserved source label,,CT column F
+ct_shallow_ac_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column F
+ct_subretinal_suprachoroidal_hemorrhage,subretinal suprachoroidal hemorrhage,integer,0 absent; 1 present; blank unresolved,,CT column N
+ct_subretinal_suprachoroidal_hemorrhage_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_subretinal_suprachoroidal_hemorrhage_status
+ct_subretinal_suprachoroidal_hemorrhage_raw,Original categorical CT label,character,Preserved source label,,CT column N
+ct_subretinal_suprachoroidal_hemorrhage_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column N
+ct_tenting,tenting,integer,0 absent; 1 present; blank unresolved,,CT column T
+ct_tenting_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_tenting_status
+ct_tenting_raw,Original categorical CT label,character,Preserved source label,,CT column T
+ct_tenting_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column T
+ct_vh,vh,integer,0 absent; 1 present; blank unresolved,,CT column M
+ct_vh_agreement,Nominal reader-agreement category,factor,"present, absent, uncertain; blank for unrecorded",,Derived from ct_vh_status
+ct_vh_grade,Vitreous hemorrhage severity,ordered,"0 none, 1 minimal, 2 partial, 3 complete; presence without grade remains blank",,CT column M
+ct_vh_raw,Original categorical CT label,character,Preserved source label,,CT column M
+ct_vh_status,Observation status,factor,"present, absent, uncertain, unassessable, unknown, missing",,CT column M
+ct_vitreous_hu_difference,vitreous hu difference,numeric,Computed from paired measurements; injured minus fellow or injured/fellow,,CT raw quantitative measurements
+ct_vitreous_hu_difference_status,Inter-eye quantitative eligibility and availability,factor,"measured = applicable and observed; bilateral_injury, aphakia, lens_dislocation, lens_deformity = not applicable; unavailable_components, missing, uncertain, unassessable, unknown = unavailable when applicable",,Protocol and source fields
+ct_vitreous_hu_fellow,vitreous hu fellow,numeric,Text uncertainty converted to missing; reason retained,HU,CT column AG
+ct_vitreous_hu_fellow_status,Quantitative measurement status,factor,measured/missing/uncertain/unassessable/unknown,,CT column AG
+ct_vitreous_hu_injured,vitreous hu injured,numeric,Text uncertainty converted to missing; reason retained,HU,CT column AF
+ct_vitreous_hu_injured_status,Quantitative measurement status,factor,measured/missing/uncertain/unassessable/unknown,,CT column AF
+d1,CT domain 1,integer,0/1; unresolved blank. D6 uses AND; others use OR.,,CT raw findings
+d1_agreement,Domain 1 agreement category,factor,present/absent/uncertain; blank for influential missing input,,Derived
+d1_blank_influential,Domain 1: blank influential,integer,0 no; 1 yes,,Derived
+d1_has_blank,Domain 1: has blank,integer,0 no; 1 yes,,Derived
+d1_has_explicit_unknown,Domain 1: has explicit unknown,integer,0 no; 1 yes,,Derived
+d1_status,Domain 1 observation status,factor,present/absent/uncertain/missing; influential blank dominates unresolved domain,,Derived
+d2,CT domain 2,integer,0/1; unresolved blank. D6 uses AND; others use OR.,,CT raw findings
+d2_agreement,Domain 2 agreement category,factor,present/absent/uncertain; blank for influential missing input,,Derived
+d2_blank_influential,Domain 2: blank influential,integer,0 no; 1 yes,,Derived
+d2_has_blank,Domain 2: has blank,integer,0 no; 1 yes,,Derived
+d2_has_explicit_unknown,Domain 2: has explicit unknown,integer,0 no; 1 yes,,Derived
+d2_status,Domain 2 observation status,factor,present/absent/uncertain/missing; influential blank dominates unresolved domain,,Derived
+d3,CT domain 3,integer,0/1; unresolved blank. D6 uses AND; others use OR.,,CT raw findings
+d3_agreement,Domain 3 agreement category,factor,present/absent/uncertain; blank for influential missing input,,Derived
+d3_blank_influential,Domain 3: blank influential,integer,0 no; 1 yes,,Derived
+d3_has_blank,Domain 3: has blank,integer,0 no; 1 yes,,Derived
+d3_has_explicit_unknown,Domain 3: has explicit unknown,integer,0 no; 1 yes,,Derived
+d3_status,Domain 3 observation status,factor,present/absent/uncertain/missing; influential blank dominates unresolved domain,,Derived
+d4,CT domain 4,integer,0/1; unresolved blank. D6 uses AND; others use OR.,,CT raw findings
+d4_agreement,Domain 4 agreement category,factor,present/absent/uncertain; blank for influential missing input,,Derived
+d4_blank_influential,Domain 4: blank influential,integer,0 no; 1 yes,,Derived
+d4_has_blank,Domain 4: has blank,integer,0 no; 1 yes,,Derived
+d4_has_explicit_unknown,Domain 4: has explicit unknown,integer,0 no; 1 yes,,Derived
+d4_status,Domain 4 observation status,factor,present/absent/uncertain/missing; influential blank dominates unresolved domain,,Derived
+d5,CT domain 5,integer,0/1; unresolved blank. D6 uses AND; others use OR.,,CT raw findings
+d5_agreement,Domain 5 agreement category,factor,present/absent/uncertain; blank for influential missing input,,Derived
+d5_blank_influential,Domain 5: blank influential,integer,0 no; 1 yes,,Derived
+d5_has_blank,Domain 5: has blank,integer,0 no; 1 yes,,Derived
+d5_has_explicit_unknown,Domain 5: has explicit unknown,integer,0 no; 1 yes,,Derived
+d5_status,Domain 5 observation status,factor,present/absent/uncertain/missing; influential blank dominates unresolved domain,,Derived
+d6,CT domain 6,integer,0/1; unresolved blank. D6 uses AND; others use OR.,,CT raw findings
+d6_agreement,Domain 6 agreement category,factor,present/absent/uncertain; blank for influential missing input,,Derived
+d6_blank_influential,Domain 6: blank influential,integer,0 no; 1 yes,,Derived
+d6_has_blank,Domain 6: has blank,integer,0 no; 1 yes,,Derived
+d6_has_explicit_unknown,Domain 6: has explicit unknown,integer,0 no; 1 yes,,Derived
+d6_status,Domain 6 observation status,factor,present/absent/uncertain/missing; influential blank dominates unresolved domain,,Derived
+d7,CT domain 7,integer,0/1; unresolved blank. D6 uses AND; others use OR.,,CT raw findings
+d7_agreement,Domain 7 agreement category,factor,present/absent/uncertain; blank for influential missing input,,Derived
+d7_blank_influential,Domain 7: blank influential,integer,0 no; 1 yes,,Derived
+d7_has_blank,Domain 7: has blank,integer,0 no; 1 yes,,Derived
+d7_has_explicit_unknown,Domain 7: has explicit unknown,integer,0 no; 1 yes,,Derived
+d7_status,Domain 7 observation status,factor,present/absent/uncertain/missing; influential blank dominates unresolved domain,,Derived
+d8,CT domain 8,integer,0/1; unresolved blank. D6 uses AND; others use OR.,,CT raw findings
+d8_agreement,Domain 8 agreement category,factor,present/absent/uncertain; blank for influential missing input,,Derived
+d8_blank_influential,Domain 8: blank influential,integer,0 no; 1 yes,,Derived
+d8_has_blank,Domain 8: has blank,integer,0 no; 1 yes,,Derived
+d8_has_explicit_unknown,Domain 8: has explicit unknown,integer,0 no; 1 yes,,Derived
+d8_status,Domain 8 observation status,factor,present/absent/uncertain/missing; influential blank dominates unresolved domain,,Derived
+endophthalmitis,endophthalmitis,numeric,,,Clinical workbook or documented investigator confirmation
+endophthalmitis_raw,endophthalmitis raw,character,,,Clinical workbook or documented investigator confirmation
+endophthalmitis_status,endophthalmitis status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+erm_raw,erm raw,character,,,Clinical workbook or documented investigator confirmation
+erm_recorded,erm recorded,numeric,,,Clinical workbook or documented investigator confirmation
+erm_status,erm status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+erm_year1_eligible_status,erm year1 eligible status,numeric,Recorded status restricted to retained eyes with >=10mo follow-up; designated visit timing investigator-verified where applicable,,Clinical workbook or documented investigator confirmation
+eye_id,Deidentified eye ID from source Goz_ID,character,One pseudonymous key per injured eye,,01_Veri_Girisi column C (Goz_ID)
+followup_ge12,followup ge12,numeric,,,Clinical workbook or documented investigator confirmation
+followup_months,followup months,numeric,,,Clinical workbook or documented investigator confirmation
+followup_rd_raw,followup rd raw,character,,,Clinical workbook or documented investigator confirmation
+followup_rd_recorded,followup rd recorded,numeric,,,Clinical workbook or documented investigator confirmation
+followup_rd_status,followup rd status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+hyphema,hyphema,numeric,,,Clinical workbook or documented investigator confirmation
+hyphema_raw,hyphema raw,character,,,Clinical workbook or documented investigator confirmation
+hyphema_status,hyphema status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+hypopyon,hypopyon,numeric,,,Clinical workbook or documented investigator confirmation
+hypopyon_raw,hypopyon raw,character,,,Clinical workbook or documented investigator confirmation
+hypopyon_status,hypopyon status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+initial_decimal,initial decimal,numeric,,,Clinical workbook or documented investigator confirmation
+initial_logmar,initial logmar,numeric,,,Clinical workbook or documented investigator confirmation
+initial_raw,initial raw,character,,,Clinical workbook or documented investigator confirmation
+initial_va_method_raw,initial va method raw,character,,,Clinical workbook or documented investigator confirmation
+initial_va_type,initial va type,character,,,Clinical workbook or documented investigator confirmation
+initial_va_unobtainable_flag,initial va unobtainable flag,numeric,,,Clinical workbook or documented investigator confirmation
+injury_mechanism_category_raw,injury mechanism category raw,character,,,Clinical workbook or documented investigator confirmation
+injury_setting_raw,injury setting raw,character,,,Clinical workbook or documented investigator confirmation
+injury_type,injury type,character,,,Clinical workbook or documented investigator confirmation
+interocular_va_difference_raw,Lower VA than the fellow eye (≥2 lines),character,"Investigator-coded functional outcome at the 10–14-month examination: injured-eye BCVA at least two lines worse than the fellow eye, using medical records. The original yes/no/unknown records are retained without recalculation.",,03_Skor_Sonuc!AP; investigator-adjudicated late 10–14-month interocular BCVA comparison
+interocular_va_difference_recorded,Lower VA than the fellow eye (≥2 lines),numeric,"Investigator-coded functional outcome at the 10–14-month examination: injured-eye BCVA at least two lines worse than the fellow eye, using medical records. The original yes/no/unknown records are retained without recalculation.",,03_Skor_Sonuc!AP; investigator-adjudicated late 10–14-month interocular BCVA comparison
+interocular_va_difference_status,Lower VA than the fellow eye (≥2 lines),character,"Investigator-coded functional outcome at the 10–14-month examination: injured-eye BCVA at least two lines worse than the fellow eye, using medical records. The original yes/no/unknown records are retained without recalculation. Source uncertainty retained; not treated as absence",,03_Skor_Sonuc!AP; investigator-adjudicated late 10–14-month interocular BCVA comparison
+interocular_va_difference_year1_eligible_status,Lower VA than the fellow eye (≥2 lines),numeric,"Investigator-coded functional outcome at the 10–14-month examination: injured-eye BCVA at least two lines worse than the fellow eye, using medical records. The original yes/no/unknown records are retained without recalculation. Recorded status restricted to retained eyes with >=10mo follow-up; designated visit timing investigator-verified where applicable",,03_Skor_Sonuc!AP; investigator-adjudicated late 10–14-month interocular BCVA comparison
+iris_defect_synechiae_raw,iris defect synechiae raw,character,,,Clinical workbook or documented investigator confirmation
+iris_defect_synechiae_recorded,iris defect synechiae recorded,numeric,,,Clinical workbook or documented investigator confirmation
+iris_defect_synechiae_status,iris defect synechiae status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+iris_defect_synechiae_year1_eligible_status,iris defect synechiae year1 eligible status,numeric,Recorded status restricted to retained eyes with >=10mo follow-up; designated visit timing investigator-verified where applicable,,Clinical workbook or documented investigator confirmation
+iris_prolapse,iris prolapse,numeric,,,Clinical workbook or documented investigator confirmation
+iris_prolapse_raw,iris prolapse raw,character,,,Clinical workbook or documented investigator confirmation
+iris_prolapse_status,iris prolapse status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+motility_restriction,motility restriction,numeric,,,Clinical workbook or documented investigator confirmation
+motility_restriction_raw,motility restriction raw,character,,,Clinical workbook or documented investigator confirmation
+motility_restriction_status,motility restriction status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+ogi,ogi,numeric,,,Clinical workbook or documented investigator confirmation
+ots_category,ots category,numeric,,,Clinical workbook or documented investigator confirmation
+ots_category_recorded,ots category recorded,numeric,,,Clinical workbook or documented investigator confirmation
+ots_raw,ots raw,numeric,,,Clinical workbook or documented investigator confirmation
+ots_raw_recorded,ots raw recorded,numeric,,,Clinical workbook or documented investigator confirmation
+ots_va_category_raw,ots va category raw,character,,,Clinical workbook or documented investigator confirmation
+ots_va_points,ots va points,numeric,,,Clinical workbook or documented investigator confirmation
+patient_id,Deidentified patient cluster ID,character,One pseudonymous key per child; bilateral eyes share a key,,Derived from verified private source patient key; source key not distributed
+perforating_injury,perforating injury,numeric,,,Clinical workbook or documented investigator confirmation
+perforating_injury_raw,perforating injury raw,character,,,Clinical workbook or documented investigator confirmation
+perforating_injury_status,perforating injury status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+phthisis_raw,phthisis raw,character,,,Clinical workbook or documented investigator confirmation
+phthisis_recorded,phthisis recorded,numeric,,,Clinical workbook or documented investigator confirmation
+phthisis_status,phthisis status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+phthisis_year1_eligible_status,phthisis year1 eligible status,numeric,Recorded status restricted to retained eyes with >=10mo follow-up; designated visit timing investigator-verified where applicable,,Clinical workbook or documented investigator confirmation
+poor6m,poor6m,numeric,1 BCVA<=0.1 at4–8mo or investigator-confirmed eye removal within6mo; 0 otherwise,,Clinical workbook or documented investigator confirmation
+poor6m_recorded,poor6m recorded,numeric,1 BCVA<=0.1 at4–8mo or investigator-confirmed eye removal within6mo; 0 otherwise,,Clinical workbook or documented investigator confirmation
+pots_category,pots category,numeric,,,Clinical workbook or documented investigator confirmation
+pots_category_recomputed,pots category recomputed,numeric,,,Clinical workbook or documented investigator confirmation
+pots_eligible,pots eligible,numeric,,,Clinical workbook or documented investigator confirmation
+pots_organic_unclean_confirmed,pots organic unclean confirmed,numeric,,,Clinical workbook or documented investigator confirmation
+pots_raw,pots raw,numeric,,,Clinical workbook or documented investigator confirmation
+pots_raw_recomputed,pots raw recomputed,numeric,,,Clinical workbook or documented investigator confirmation
+pots_surgery_delay_gt48_confirmed,pots surgery delay gt48 confirmed,numeric,,,Clinical workbook or documented investigator confirmation
+presentation_hours,presentation hours,numeric,,,Clinical workbook or documented investigator confirmation
+rapd,rapd,numeric,,,Clinical workbook or documented investigator confirmation
+rapd_raw,rapd raw,character,,,Clinical workbook or documented investigator confirmation
+rapd_status,rapd status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+rd_event_year1_confirmed,rd event year1 confirmed,numeric,"1 for five investigator-confirmed new/recurrent RD events within1year; all other entries blank, not inferred negative",,Clinical workbook or documented investigator confirmation
+rd_no_event_12m_candidate,rd no event 12m candidate,numeric,"Candidate negative with recordedNo,FU>=12mo,retainedeye; adequacy of negative ascertainment requires clinical review",,Clinical workbook or documented investigator confirmation
+rd_no_event_short_followup,rd no event short followup,numeric,,,Clinical workbook or documented investigator confirmation
+reader,Independent reader,factor,radiologist or ophthalmologist,,Source reader workbook
+removed,removed,numeric,,,Clinical workbook or documented investigator confirmation
+removed_within6m_confirmed,removed within6m confirmed,numeric,Investigator-confirmed timing of eye removal within six months,,Clinical workbook or documented investigator confirmation
+retinal_scar_raw,retinal scar raw,character,,,Clinical workbook or documented investigator confirmation
+retinal_scar_recorded,retinal scar recorded,numeric,,,Clinical workbook or documented investigator confirmation
+retinal_scar_status,retinal scar status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+retinal_scar_year1_eligible_status,retinal scar year1 eligible status,numeric,Recorded status restricted to retained eyes with >=10mo follow-up; designated visit timing investigator-verified where applicable,,Clinical workbook or documented investigator confirmation
+rupture,rupture,numeric,,,Clinical workbook or documented investigator confirmation
+rupture_raw,rupture raw,character,,,Clinical workbook or documented investigator confirmation
+rupture_status,rupture status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+sex,sex,character,,,Clinical workbook or documented investigator confirmation
+side,side,character,,,Clinical workbook or documented investigator confirmation
+source_row,Source workbook row for traceability,integer,Header is row1; active data rows2–60,,Original workbook row
+surgery_count,surgery count,numeric,,,Clinical workbook or documented investigator confirmation
+surgery_hours,surgery hours,numeric,,,Clinical workbook or documented investigator confirmation
+surgery_required,surgery required,numeric,,,Clinical workbook or documented investigator confirmation
+suspected_ogi,suspected ogi,numeric,,,Clinical workbook or documented investigator confirmation
+traumatic_cataract,traumatic cataract,numeric,,,Clinical workbook or documented investigator confirmation
+traumatic_cataract_raw,traumatic cataract raw,character,,,Clinical workbook or documented investigator confirmation
+traumatic_cataract_status,traumatic cataract status,character,Source uncertainty retained; not treated as absence,,Clinical workbook or documented investigator confirmation
+va12_decimal,va12 decimal,numeric,,,Clinical workbook or documented investigator confirmation
+va12_logmar,va12 logmar,numeric,,,Clinical workbook or documented investigator confirmation
+va12_raw,va12 raw,character,,,Clinical workbook or documented investigator confirmation
+va12_type,va12 type,character,,,Clinical workbook or documented investigator confirmation
+va6_category,va6 category,numeric,"Source five-level acuity category, separate from the three-band descriptive endpoint. 1 >=0.5; 2 >=0.1 and <0.5; 3 CF or chartVA<0.1; 4 LP/HM; 5 NLP; removal/unavailable blank",,Clinical workbook or documented investigator confirmation
+va6_decimal,va6 decimal,numeric,,,Clinical workbook or documented investigator confirmation
+va6_logmar,va6 logmar,numeric,,,Clinical workbook or documented investigator confirmation
+va6_raw,va6 raw,character,,,Clinical workbook or documented investigator confirmation
+va6_type,va6 type,character,,,Clinical workbook or documented investigator confirmation
+zone,zone,numeric,,,Clinical workbook or documented investigator confirmation

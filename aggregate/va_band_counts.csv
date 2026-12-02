@@ -1,0 +1,13 @@
+group,band,eyes,total
+all_retained,low,12,58
+all_retained,middle,9,58
+all_retained,high,37,58
+matched_ots_bt6,low,7,42
+matched_ots_bt6,middle,4,42
+matched_ots_bt6,high,31,42
+open_retained,low,9,27
+open_retained,middle,7,27
+open_retained,high,11,27
+closed_retained,low,3,31
+closed_retained,middle,2,31
+closed_retained,high,26,31
